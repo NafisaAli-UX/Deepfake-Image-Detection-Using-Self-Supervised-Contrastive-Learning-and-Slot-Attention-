@@ -1,0 +1,163 @@
+=== Cell 23 ===
+=== Cell 25 ===
+==================================================
+PHASE 2: Supervised Fine-tuning with SlotCon (Optimized)
+==================================================
+Loaded pretrained encoder from Kaggle inputs.
+
+--- Phase 2a: Training Classification Head (Encoder Frozen) ---
+Epoch 1/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m74s[0m 148ms/step - accuracy: 0.9218 - loss: 0.2268 - val_accuracy: 0.8934 - val_loss: 0.3281
+Epoch 2/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m61s[0m 139ms/step - accuracy: 0.9222 - loss: 0.2135 - val_accuracy: 0.8974 - val_loss: 0.2843
+Epoch 3/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9224 - loss: 0.2064 - val_accuracy: 0.8920 - val_loss: 0.2871
+Epoch 4/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 137ms/step - accuracy: 0.9199 - loss: 0.2107 - val_accuracy: 0.8957 - val_loss: 0.2774
+Epoch 5/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9231 - loss: 0.2028 - val_accuracy: 0.8977 - val_loss: 0.2738
+Epoch 6/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9193 - loss: 0.2043 - val_accuracy: 0.9010 - val_loss: 0.2794
+Epoch 7/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9215 - loss: 0.2035 - val_accuracy: 0.8967 - val_loss: 0.2710
+Epoch 8/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 137ms/step - accuracy: 0.9198 - loss: 0.2017 - val_accuracy: 0.8974 - val_loss: 0.2694
+Epoch 9/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 137ms/step - accuracy: 0.9208 - loss: 0.1976 - val_accuracy: 0.8974 - val_loss: 0.2674
+Epoch 10/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9234 - loss: 0.1946 - val_accuracy: 0.8904 - val_loss: 0.2717
+Epoch 11/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9226 - loss: 0.2006 - val_accuracy: 0.8984 - val_loss: 0.2702
+Epoch 12/12
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m60s[0m 136ms/step - accuracy: 0.9263 - loss: 0.1965 - val_accuracy: 0.8987 - val_loss: 0.2676
+
+--- Phase 2b: Fine-tuning entire model (Encoder Unfrozen) ---
+Epoch 1/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m255s[0m 538ms/step - accuracy: 0.8978 - loss: 0.2465 - val_accuracy: 0.8514 - val_loss: 0.3685 - learning_rate: 5.0000e-05
+Epoch 2/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9041 - loss: 0.2399 - val_accuracy: 0.8847 - val_loss: 0.2827 - learning_rate: 5.0000e-05
+Epoch 3/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.8987 - loss: 0.2487 - val_accuracy: 0.8354 - val_loss: 0.3676 - learning_rate: 5.0000e-05
+Epoch 4/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9025 - loss: 0.2414 - val_accuracy: 0.8877 - val_loss: 0.2884 - learning_rate: 5.0000e-05
+Epoch 5/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9045 - loss: 0.2373 - val_accuracy: 0.8854 - val_loss: 0.3046 - learning_rate: 5.0000e-05
+Epoch 6/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 529ms/step - accuracy: 0.9066 - loss: 0.2327 - val_accuracy: 0.8757 - val_loss: 0.3095 - learning_rate: 5.0000e-05
+Epoch 7/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9121 - loss: 0.2257 - val_accuracy: 0.8637 - val_loss: 0.3358 - learning_rate: 5.0000e-05
+Epoch 8/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 529ms/step - accuracy: 0.9079 - loss: 0.2310 - val_accuracy: 0.8827 - val_loss: 0.2865 - learning_rate: 5.0000e-05
+Epoch 9/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 506ms/step - accuracy: 0.9096 - loss: 0.2257
+Epoch 9: ReduceLROnPlateau reducing learning rate to 2.499999936844688e-05.
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 529ms/step - accuracy: 0.9120 - loss: 0.2238 - val_accuracy: 0.8780 - val_loss: 0.3107 - learning_rate: 5.0000e-05
+Epoch 10/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9193 - loss: 0.2068 - val_accuracy: 0.8910 - val_loss: 0.2765 - learning_rate: 2.5000e-05
+Epoch 11/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9173 - loss: 0.2087 - val_accuracy: 0.8820 - val_loss: 0.3130 - learning_rate: 2.5000e-05
+Epoch 12/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9231 - loss: 0.1990 - val_accuracy: 0.8880 - val_loss: 0.2908 - learning_rate: 2.5000e-05
+Epoch 13/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m234s[0m 533ms/step - accuracy: 0.9240 - loss: 0.1948 - val_accuracy: 0.8937 - val_loss: 0.2837 - learning_rate: 2.5000e-05
+Epoch 14/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m234s[0m 534ms/step - accuracy: 0.9252 - loss: 0.1902 - val_accuracy: 0.8987 - val_loss: 0.2645 - learning_rate: 2.5000e-05
+Epoch 15/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9258 - loss: 0.1935 - val_accuracy: 0.8924 - val_loss: 0.2843 - learning_rate: 2.5000e-05
+Epoch 16/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9287 - loss: 0.1841 - val_accuracy: 0.8777 - val_loss: 0.2939 - learning_rate: 2.5000e-05
+Epoch 17/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9289 - loss: 0.1815 - val_accuracy: 0.8820 - val_loss: 0.3172 - learning_rate: 2.5000e-05
+Epoch 18/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9305 - loss: 0.1789 - val_accuracy: 0.8917 - val_loss: 0.2936 - learning_rate: 2.5000e-05
+Epoch 19/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9307 - loss: 0.1806 - val_accuracy: 0.8977 - val_loss: 0.2766 - learning_rate: 2.5000e-05
+Epoch 20/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9332 - loss: 0.1737 - val_accuracy: 0.8964 - val_loss: 0.2723 - learning_rate: 2.5000e-05
+Epoch 21/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 506ms/step - accuracy: 0.9314 - loss: 0.1763
+Epoch 21: ReduceLROnPlateau reducing learning rate to 1.249999968422344e-05.
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9348 - loss: 0.1729 - val_accuracy: 0.8897 - val_loss: 0.2997 - learning_rate: 2.5000e-05
+Epoch 22/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9383 - loss: 0.1645 - val_accuracy: 0.8984 - val_loss: 0.2686 - learning_rate: 1.2500e-05
+Epoch 23/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9387 - loss: 0.1584 - val_accuracy: 0.8974 - val_loss: 0.2734 - learning_rate: 1.2500e-05
+Epoch 24/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9386 - loss: 0.1592 - val_accuracy: 0.8957 - val_loss: 0.2706 - learning_rate: 1.2500e-05
+Epoch 25/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9433 - loss: 0.1543 - val_accuracy: 0.9000 - val_loss: 0.2686 - learning_rate: 1.2500e-05
+Epoch 26/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9387 - loss: 0.1550 - val_accuracy: 0.9047 - val_loss: 0.2697 - learning_rate: 1.2500e-05
+Epoch 27/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9416 - loss: 0.1581 - val_accuracy: 0.9010 - val_loss: 0.2651 - learning_rate: 1.2500e-05
+Epoch 28/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 506ms/step - accuracy: 0.9459 - loss: 0.1436
+Epoch 28: ReduceLROnPlateau reducing learning rate to 6.24999984211172e-06.
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9441 - loss: 0.1503 - val_accuracy: 0.9007 - val_loss: 0.2749 - learning_rate: 1.2500e-05
+Epoch 29/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9459 - loss: 0.1421 - val_accuracy: 0.8990 - val_loss: 0.2760 - learning_rate: 6.2500e-06
+Epoch 30/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9463 - loss: 0.1484 - val_accuracy: 0.9000 - val_loss: 0.2639 - learning_rate: 6.2500e-06
+Epoch 31/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9443 - loss: 0.1505 - val_accuracy: 0.8997 - val_loss: 0.2660 - learning_rate: 6.2500e-06
+Epoch 32/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9456 - loss: 0.1454 - val_accuracy: 0.9044 - val_loss: 0.2614 - learning_rate: 6.2500e-06
+Epoch 33/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9461 - loss: 0.1442 - val_accuracy: 0.9027 - val_loss: 0.2597 - learning_rate: 6.2500e-06
+Epoch 34/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 529ms/step - accuracy: 0.9475 - loss: 0.1406 - val_accuracy: 0.9034 - val_loss: 0.2636 - learning_rate: 6.2500e-06
+Epoch 35/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9476 - loss: 0.1425 - val_accuracy: 0.9034 - val_loss: 0.2649 - learning_rate: 6.2500e-06
+Epoch 36/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 529ms/step - accuracy: 0.9470 - loss: 0.1425 - val_accuracy: 0.8957 - val_loss: 0.2892 - learning_rate: 6.2500e-06
+Epoch 37/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9458 - loss: 0.1447 - val_accuracy: 0.9034 - val_loss: 0.2649 - learning_rate: 6.2500e-06
+Epoch 38/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9487 - loss: 0.1401 - val_accuracy: 0.9030 - val_loss: 0.2725 - learning_rate: 6.2500e-06
+Epoch 39/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m234s[0m 533ms/step - accuracy: 0.9489 - loss: 0.1394 - val_accuracy: 0.9060 - val_loss: 0.2631 - learning_rate: 6.2500e-06
+Epoch 40/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 506ms/step - accuracy: 0.9494 - loss: 0.1354
+Epoch 40: ReduceLROnPlateau reducing learning rate to 3.12499992105586e-06.
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m233s[0m 533ms/step - accuracy: 0.9487 - loss: 0.1383 - val_accuracy: 0.9077 - val_loss: 0.2596 - learning_rate: 6.2500e-06
+Epoch 41/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9502 - loss: 0.1359 - val_accuracy: 0.9050 - val_loss: 0.2629 - learning_rate: 3.1250e-06
+Epoch 42/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9518 - loss: 0.1354 - val_accuracy: 0.8990 - val_loss: 0.2675 - learning_rate: 3.1250e-06
+Epoch 43/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9496 - loss: 0.1380 - val_accuracy: 0.9037 - val_loss: 0.2628 - learning_rate: 3.1250e-06
+Epoch 44/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9463 - loss: 0.1455 - val_accuracy: 0.9024 - val_loss: 0.2636 - learning_rate: 3.1250e-06
+Epoch 45/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9498 - loss: 0.1375 - val_accuracy: 0.9054 - val_loss: 0.2671 - learning_rate: 3.1250e-06
+Epoch 46/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9504 - loss: 0.1351 - val_accuracy: 0.9034 - val_loss: 0.2639 - learning_rate: 3.1250e-06
+Epoch 47/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 506ms/step - accuracy: 0.9476 - loss: 0.1311
+Epoch 47: ReduceLROnPlateau reducing learning rate to 1.56249996052793e-06.
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9498 - loss: 0.1330 - val_accuracy: 0.8984 - val_loss: 0.2670 - learning_rate: 3.1250e-06
+Epoch 48/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9503 - loss: 0.1367 - val_accuracy: 0.8977 - val_loss: 0.2662 - learning_rate: 1.5625e-06
+Epoch 49/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9509 - loss: 0.1318 - val_accuracy: 0.9024 - val_loss: 0.2622 - learning_rate: 1.5625e-06
+Epoch 50/50
+[1m438/438[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m232s[0m 530ms/step - accuracy: 0.9506 - loss: 0.1362 - val_accuracy: 0.9007 - val_loss: 0.2654 - learning_rate: 1.5625e-06
+Loading best model checkpoint for evaluation...
+Model saved to best_slotcon_model.keras
+
+Evaluating on test set...
+[1m94/94[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m12s[0m 108ms/step - accuracy: 0.9073 - loss: 0.2550
+Test Loss: 0.25504952669143677
+Test Accuracy: 0.9073333144187927
+[1m94/94[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m13s[0m 123ms/step
+Accuracy: 0.9073333333333333
+              precision    recall  f1-score   support
+
+         0.0       0.94      0.87      0.90      1500
+         1.0       0.88      0.94      0.91      1500
+
+    accuracy                           0.91      3000
+   macro avg       0.91      0.91      0.91      3000
+weighted avg       0.91      0.91      0.91      3000
+
+
